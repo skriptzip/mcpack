@@ -1,4 +1,4 @@
-# mcsync: Modpack-Auto-Update via packwiz + Prism
+# KraftAttak: Modpack-Auto-Update via packwiz + Prism
 
 Pack: NeoForge 21.1.269, Minecraft 1.21.1 (Ordner `pack/`, wird gehostet).
 
