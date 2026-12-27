@@ -211,8 +211,8 @@ hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
 metafile = true
 
 [[files]]
-file = "mods/megaton-kiloton-addon.pw.toml"
-hash = "2c7e74fb48b6284ed2d9cee5a9de8a8bcc41da34867eccf7bc3243414bb35ad7"
+file = "mods/megaton.pw.toml"
+hash = "47d18544c85fab0d63443c212599401d2fb7c0bea669d253b29a9f85fb393dc4"
 metafile = true
 
 [[files]]

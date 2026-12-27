@@ -1,0 +1,8 @@
+name = "Megaton"
+filename = "Megaton-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://skriptzip.github.io/mcpack/hosted/Megaton-1.0.0-1.21.1.jar"
+hash-format = "sha256"
+hash = "0a16165bbba4f8a6c3f20401f5d119d00960a2f749c95e38fda33976330fcb58"
