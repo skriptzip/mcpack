@@ -142,7 +142,7 @@ metafile = true
 
 [[files]]
 file = "mods/fresh-animations-make-it-compatible.pw.toml"
-hash = "e923f4e5719c8f4e6434bbf5aa6f811bf7a15ee9d8679c5fa5d7e4f2b3ca1569"
+hash = "469998707afa0bb9f35e190a44585e6a5d111fd282cdc7915433bd5c6d225085"
 metafile = true
 
 [[files]]
@@ -287,12 +287,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
+hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+hash = "f4bc20e3483a7a935b9ee674227aad73d24ecc4ea93e6c2d99955927a2197b20"
 metafile = true
 
 [[files]]
