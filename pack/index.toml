@@ -41,6 +41,11 @@ hash = "961ddb497832118c0eb389c7d668f5fb881461776e62b9c7af82afdb3b2fed9b"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
@@ -123,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/ct-overhaul-village.pw.toml"
 hash = "c5fca9eb7028486e6d9f71823077465e22946031968f8cc0ede491d317978394"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "9aa177833ebfeee5af11f5482898b945605775004abadcadd16f73ac35dbce85"
 metafile = true
 
 [[files]]
@@ -236,6 +246,11 @@ hash = "da80c8a862bd615f3e44d2e02975d9b6acbe68f2420ca92968cd093216cecad5"
 metafile = true
 
 [[files]]
+file = "mods/ok-zoomer.pw.toml"
+hash = "dbccb8f573d75d0a56d1cc6e6bcc2e255ba2cb25c81f469811ed2590248ad7df"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
@@ -258,6 +273,11 @@ metafile = true
 [[files]]
 file = "mods/saturnxcore.pw.toml"
 hash = "92fd55159a4424f01a218834de1d933f8139c86b0dbf99dd80d7a8105d4a059a"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
