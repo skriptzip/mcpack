@@ -294,3 +294,8 @@ metafile = true
 file = "servers.dat"
 hash = "d70d382efd3dfb492f91d84d115a12b8a5aace4e1d9186cf182304230802b1a1"
 preserve = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+metafile = true
