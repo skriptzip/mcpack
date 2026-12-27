@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KraftAttak: Enhanced [1.21.1]</title>
+<link rel="icon" href="logo-simple.png">
+<style>
+:root{--bg:#14171f;--card:#1d222e;--line:#2c3344;--brass:#e3b869;--text:#eef0f4;--mut:#9aa3b5;--green:#5fbf4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:40px 20px 80px}
+header{text-align:center}header img{width:150px;height:150px;border-radius:28px}
+h1{font-size:34px;margin:16px 0 4px;color:var(--brass)}header p{color:var(--mut);margin:0}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 8px}
+.btn{background:var(--green);color:#0d1f0b;font-weight:700;padding:14px 26px;border-radius:12px;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--text);border:1px solid var(--line)}
+.hint{text-align:center;color:var(--mut);font-size:14px;margin:0 0 8px}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 26px;margin-top:22px}
+h2{margin:0 0 12px;font-size:20px;color:var(--brass)}
+ol,ul{margin:0;padding-left:22px}li{margin:4px 0}
+.url{display:flex;gap:8px;margin:12px 0 0}.url input{flex:1;min-width:0;background:#0f1218;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;font:13px ui-monospace,Consolas,monospace}
+.url button{background:var(--brass);color:#2b1a05;border:0;border-radius:8px;padding:0 16px;font-weight:700;cursor:pointer}
+dl{display:grid;grid-template-columns:150px 1fr;gap:6px 12px;margin:0}dt{color:var(--mut)}dd{margin:0}
+code{background:#0f1218;padding:2px 6px;border-radius:6px;font-size:14px}
+details summary{cursor:pointer;font-weight:600}
+.mods{columns:2;column-gap:28px;margin-top:12px;font-size:14px;list-style:none;padding:0}
+.tag{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-left:4px}
+footer{text-align:center;color:var(--mut);font-size:13px;margin-top:30px}
+@media(max-width:560px){.mods{columns:1}dl{grid-template-columns:1fr}}
+</style></head><body><main>
+<header><img src="logo-simple.png" alt="KraftAttak Logo">
+<h1>KraftAttak: Enhanced</h1>
+<p>Create-Modpack für Minecraft 1.21.1, 100% Original, bestellt auf Wish</p>
+<div class="btns"><a class="btn" href="prismlauncher://import?url=https%3A%2F%2Fskriptzip.github.io%2Fmcpack%2FKraftAttak%25EA%259E%2589%2520Enhanced%2520%255B1.21.1%255D.zip">In Prism öffnen</a><a class="btn alt" href="https://prismlauncher.org/download/">Prism herunterladen</a></div>
+<p class="hint">Funktioniert nur mit installiertem Prism Launcher. Prism fragt vor dem Import noch einmal nach.</p></header>
+<section><h2>Installation</h2><ol>
+<li>Prism Launcher installieren und mit dem Microsoft-Konto anmelden.</li>
+<li>Oben auf <b>In Prism öffnen</b> klicken. Alternativ in Prism <i>Instanz hinzufügen, Importieren</i> wählen und diesen Link einfügen:
+<div class="url"><input id="u" readonly value="https://skriptzip.github.io/mcpack/KraftAttak%EA%9E%89%20Enhanced%20%5B1.21.1%5D.zip"><button onclick="navigator.clipboard.writeText(document.getElementById('u').value);this.textContent='Kopiert'">Kopieren</button></div></li>
+<li>Instanz starten. Beim ersten Start werden alle Mods geladen, das dauert ein paar Minuten.</li></ol>
+<p style="margin:12px 0 0;color:var(--mut)">Danach aktualisiert sich das Pack bei jedem Start von selbst. Du musst nichts weiter tun, brauchst aber beim Start Internet.</p></section>
+<section><h2>Infos</h2><dl>
+<dt>Minecraft</dt><dd>1.21.1</dd><dt>Loader</dt><dd>NeoForge 21.1.269</dd>
+<dt>Server</dt><dd><code>play.casualv.de</code> (in der Serverliste, Direktbeitritt beim Start)</dd>
+<dt>Arbeitsspeicher</dt><dd>6 GB reserviert (anpassbar in den Instanz-Einstellungen)</dd>
+<dt>Shader</dt><dd>Complementary Unbound, beim ersten Start aktiv</dd>
+<dt>Mods</dt><dd>58</dd></dl></section>
+<section><h2>Häufige Fragen</h2><ul>
+<li><b>Direkt auf den Server?</b> Die Instanz springt beim Start auf den Server. Solo spielen: Einstellungen, Verschiedenes, Server beim Start betreten ausschalten.</li>
+<li><b>Eigene Mods?</b> Dateien, die du selbst in <code>mods</code> legst, bleiben liegen. Sie können aber mit dem Pack kollidieren.</li>
+<li><b>Fehler beim Start?</b> Nachricht mit dem Prism-Log (Rechtsklick auf die Instanz, Protokolle) schicken.</li></ul></section>
+<section><details><summary>Alle 58 Mods anzeigen</summary><ul class="mods">
+<li>3D Skin Layers <span class="tag">Client</span></li>
+<li>Architectury API</li>
+<li>Ars Nouveau</li>
+<li>Ars Technica</li>
+<li>Building Gadgets</li>
+<li>CC: Tweaked</li>
+<li>CCPowerGridCompat</li>
+<li>ChoiceTheorem's Overhauled Village</li>
+<li>Create</li>
+<li>Create Aeronautics</li>
+<li>Create Big Cannons</li>
+<li>Create Contraption Terminals</li>
+<li>Create Deep Seas [BETA]</li>
+<li>Create: Connected</li>
+<li>Create: Copper &amp; Zinc</li>
+<li>Create: Copycats+</li>
+<li>Create: Diesel Generators</li>
+<li>Create: Dragons Plus</li>
+<li>Create: Dreams &amp; Desires</li>
+<li>Create: Enchantment Industry</li>
+<li>Create: Hypertubes</li>
+<li>Create: Interiors</li>
+<li>Create: Oxidized</li>
+<li>Create: Power chip</li>
+<li>Create: Power Grid</li>
+<li>Create: Power Loader</li>
+<li>Create: Radars</li>
+<li>Curios API</li>
+<li>Explorify</li>
+<li>FerriteCore</li>
+<li>Fresh Animations - Make it compatible <span class="tag">Client</span></li>
+<li>FTB Library (NeoForge)</li>
+<li>FTB Ultimine (NeoForge)</li>
+<li>Geckolib</li>
+<li>GraveStone Mod</li>
+<li>Iris &amp; Oculus Flywheel Compat <span class="tag">Client</span></li>
+<li>Iris Shaders <span class="tag">Client</span></li>
+<li>Jade 🔍</li>
+<li>Just Enough Items (JEI)</li>
+<li>Kiloton - Nukes</li>
+<li>Kiloton: Escalation</li>
+<li>Lithostitched</li>
+<li>Macaw's Bridges</li>
+<li>Megaton</li>
+<li>MezzConfig</li>
+<li>ModernFix</li>
+<li>Music Disc Maker</li>
+<li>Productive Trees</li>
+<li>Ritchie's Projectile Library</li>
+<li>Sable</li>
+<li>SaturnXCore</li>
+<li>Sodium <span class="tag">Client</span></li>
+<li>Terralith</li>
+<li>Thaumaturge</li>
+<li>Tom's Simple Storage Mod</li>
+<li>Traveler's Backpack</li>
+<li>Xaero's Minimap <span class="tag">Client</span></li>
+<li>Xaero's World Map <span class="tag">Client</span></li>
+</ul></details></section>
+<footer>Gepflegt mit <a href="https://packwiz.infra.link/" style="color:var(--brass)">packwiz</a>, <a href="https://github.com/skriptzip/mcpack" style="color:var(--brass)">Quellcode</a></footer>
+</main></body></html>
