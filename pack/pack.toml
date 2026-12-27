@@ -1,0 +1,13 @@
+name = "Create Pack"
+author = "mcsync"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f97ccb1f5ca243e3ac08fe2b6f6bec2799a3b1ff27adea739e9f8adb51603961"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.269"

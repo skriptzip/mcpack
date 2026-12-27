@@ -1,0 +1,13 @@
+name = "Kiloton: Escalation"
+filename = "KilotonEscalation-1.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "605ea9d6747cd009db0eaf91f563c85756cafd35"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10527786
+project-id = 1836085

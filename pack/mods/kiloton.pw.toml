@@ -1,0 +1,13 @@
+name = "Kiloton - Nukes"
+filename = "Kiloton-1.12.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f82f6fcae21f6834b5b7545438fb5806532947ca"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10505174
+project-id = 1780620

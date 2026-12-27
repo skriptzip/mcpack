@@ -1,0 +1,13 @@
+name = "SaturnXCore"
+filename = "saturnxcore-2.1.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ffe0766d47c70cbf520ee706420deec879b48b04"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10085181
+project-id = 1290847
