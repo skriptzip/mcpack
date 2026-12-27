@@ -1,6 +1,6 @@
 # KraftAttak: Enhanced [1.21.1]
 
-Create-Modpack für Minecraft 1.21.1 mit NeoForge 21.1.269 (58 Mods, Shader Complementary Unbound). Aktualisiert sich bei jedem Start selbst, gepflegt mit [packwiz](https://packwiz.infra.link/).
+Create-Modpack für Minecraft 1.21.1 mit NeoForge 21.1.269 (62 Mods, Shader Complementary Unbound). Aktualisiert sich bei jedem Start selbst, gepflegt mit [packwiz](https://packwiz.infra.link/).
 
 Seite mit Anleitung: https://skriptzip.github.io/mcpack/
 

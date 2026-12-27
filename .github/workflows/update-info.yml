@@ -1,0 +1,20 @@
+name: Update mod info
+on:
+  push:
+    branches: [main]
+    paths: ['pack/mods/**']
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pwsh ./update-info.ps1
+      - name: Commit changes
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update mod info"
+          git push
