@@ -1,6 +1,7 @@
 name = "Complementary Shaders - Unbound"
 filename = "ComplementaryUnbound_r5.10.1.zip"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"

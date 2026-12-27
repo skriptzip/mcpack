@@ -302,5 +302,5 @@ preserve = true
 
 [[files]]
 file = "shaderpacks/complementary-unbound.pw.toml"
-hash = "9367acc0c715d432bc3b99329cddf1f576046b4787679e5c9fcad99614585c5c"
+hash = "a5bd79d85ed9c7812c4750342be4dcfb748df064160817257ff07b1f4fe6c3af"
 metafile = true
