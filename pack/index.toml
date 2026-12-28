@@ -41,6 +41,11 @@ hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
 
 [[files]]
+file = "mods/cc-directgpu.pw.toml"
+hash = "39e16632c8b989f3dc479160bfc641e6e45d1291e7656550d774fa9c13d8fba8"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "4994aea04371402e19cfed72af81bb9ceb6d180b507df0408a7abf0764f53d15"
 metafile = true

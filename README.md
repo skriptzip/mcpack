@@ -2,7 +2,7 @@
 
 ![live version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fskriptzip.github.io%2Fmcpack%2Fpack%2Fpack.toml&query=%24.version&label=live%20version&color=e3b869&cacheSeconds=300)
 
-Create-based modpack for Minecraft 1.21.1 on NeoForge 21.1.269 (76 mods, Complementary Unbound shader). It updates itself on every launch and is maintained with [packwiz](https://packwiz.infra.link/).
+Create-based modpack for Minecraft 1.21.1 on NeoForge 21.1.269 (77 mods, Complementary Unbound shader). It updates itself on every launch and is maintained with [packwiz](https://packwiz.infra.link/).
 
 Landing page with instructions (German): https://skriptzip.github.io/mcpack/
 
