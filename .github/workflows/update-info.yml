@@ -16,5 +16,5 @@ jobs:
           git diff --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update mod info"
+          git commit -am "chore: update mod info"
           git push
