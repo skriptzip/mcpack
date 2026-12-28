@@ -1,0 +1,13 @@
+name = "UnlimitedPeripheralWorks"
+filename = "peripheralworks-forge-1.21.1-1.10.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sf7QBsRP/versions/p1PBZ5By/peripheralworks-forge-1.21.1-1.10.1.jar"
+hash-format = "sha512"
+hash = "0aa560327ef15547948b419032f2d9f867918f2e09d2693aa513647480de5a55d5316c94b40b548a30540252646428e35d3d256452d5e0fad4717e5b6b2519e3"
+
+[update]
+[update.modrinth]
+mod-id = "Sf7QBsRP"
+version = "p1PBZ5By"

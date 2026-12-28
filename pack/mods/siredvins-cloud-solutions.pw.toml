@@ -1,0 +1,13 @@
+name = "SirEdvin's Cloud Solutions"
+filename = "cloudsolutions-forge-1.21.1-0.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e640cbd7e63ba9b8cb0bbe8083c793de49928c7a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10287557
+project-id = 918795
