@@ -28,5 +28,5 @@ $h = [regex]::Replace($h, '(?s)(<ul class="mods">\n).*?(\n</ul>)', { param($m) $
 
 $f = "$root/README.md"
 $r = [IO.File]::ReadAllText($f, $utf8)
-[IO.File]::WriteAllText($f, ($r -replace '\(\d+ Mods', "($n Mods"), $utf8)
+[IO.File]::WriteAllText($f, ($r -replace '\(\d+ mods', "($n mods"), $utf8)
 "$n Mods eingetragen."
