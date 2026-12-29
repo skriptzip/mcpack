@@ -1,12 +1,12 @@
 name = "KraftAttak"
 author = "mcsync"
-version = "1.3.0"
+version = "1.4.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "3e197e24321445d106edf0aa97fda1027e0802c15c587761c5ca7011259e918f"
+hash = "24699bff0fef767892b9e62fe5decae7e56a1080a69df73b73652b202c3c859c"
 
 [versions]
 minecraft = "1.21.1"

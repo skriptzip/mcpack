@@ -1,0 +1,13 @@
+name = "Portable Spawners"
+filename = "portablespawner-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TASFM9Js/versions/Ij2vQFXl/portablespawner-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "cc2f8189a00a848b28514ee05c971b6def2d237dfbe35bfeae73f0c6c10bbe744b9cbd53e0a4bb08d02537b657010faf69bfc8089e84af8eca91bb4f933b376e"
+
+[update]
+[update.modrinth]
+mod-id = "TASFM9Js"
+version = "Ij2vQFXl"

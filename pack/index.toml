@@ -306,6 +306,11 @@ hash = "dbccb8f573d75d0a56d1cc6e6bcc2e255ba2cb25c81f469811ed2590248ad7df"
 metafile = true
 
 [[files]]
+file = "mods/portable-spawners.pw.toml"
+hash = "ebd08f69780ae1d0598d82de639c7fb3793b5601c4e51ff89a11da9487584ed5"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
 hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
