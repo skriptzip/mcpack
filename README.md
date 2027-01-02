@@ -1,4 +1,4 @@
-# KraftAttak: Enhanced [1.21.1]
+# KraftAttak Enhanced 1.21.1
 
 ![live version](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fskriptzip.github.io%2Fmcpack%2Fpack%2Fpack.toml&query=%24.version&label=live%20version&color=e3b869&cacheSeconds=300)
 
@@ -11,7 +11,7 @@ Landing page with instructions (German): https://skriptzip.github.io/mcpack/
 1. Install [Prism Launcher](https://prismlauncher.org/download/).
 2. In Prism choose *Add Instance*, *Import* and paste this link:
 
-       https://skriptzip.github.io/mcpack/KraftAttak%EA%9E%89%20Enhanced%20%5B1.21.1%5D.zip
+       https://skriptzip.github.io/mcpack/KraftAttak%20Enhanced%201.21.1.zip
 
 3. Start the instance. The first launch downloads all mods.
 
